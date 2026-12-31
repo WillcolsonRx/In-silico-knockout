@@ -1,0 +1,17 @@
+{
+  "name": "scTenifoldKnk (PBMC3k virtual knockout)",
+  "build": {
+    "context": ".",
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r",
+        "REditorSupport.r-syntax"
+      ]
+    }
+  },
+  "postCreateCommand": "Rscript -e \"library(scTenifoldKnk); cat('scTenifoldKnk ready\\n')\"",
+  "remoteUser": "root"
+}
